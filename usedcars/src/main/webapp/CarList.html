@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Car List</title>
+</head>
+<body>
+
+<h2>All Cars</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Brand</th>
+            <th>Model</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody id="carTable"></tbody>
+</table>
+
+<script>
+fetch("/api/cars")
+.then(res => res.json())
+.then(data => {
+    let rows = "";
+    data.forEach(car => {
+        rows += `
+        <tr>
+            <td>${car.id}</td>
+            <td>${car.brand}</td>
+            <td>${car.model}</td>
+            <td>${car.price}</td>
+        </tr>`;
+    });
+    document.getElementById("carTable").innerHTML = rows;
+});
+</script>
+
+</body>
+</html>
