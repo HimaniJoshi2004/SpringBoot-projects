@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Employee Registration</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.35),
+    rgba(0,0,0,0.35)),
+    url('images/office.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.container{
+    width:450px;
+    padding:35px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.2);
+
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+h2{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:15px;
+}
+
+.input-group input:focus{
+    box-shadow:0 0 8px #4facfe;
+}
+
+.btn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+    transition:0.3s;
+}
+
+.footer{
+    text-align:center;
+    margin-top:18px;
+    color:white;
+}
+
+.footer a{
+    color:#00f2fe;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Employee Registration</h2>
+
+    <form action="/registerEmployee" method="post">
+
+        <div class="input-group">
+            <input type="text"
+                   name="firstname"
+                   placeholder="👤 Employee FirstName"
+                   required>
+        </div>
+        <div class="input-group">
+            <input type="text"
+                   name="lastname"
+                   placeholder="👤 Employee LastName"
+                   required>
+        </div>
+        
+
+        <div class="input-group">
+            <input type="email"
+                   name="email"
+                   placeholder="📧 Email Address"
+                   required>
+        </div>
+
+        <div class="input-group">
+            <input type="tel"
+                   name="mobile"
+                   placeholder="📱 Mobile Number"
+                   required>
+        </div>
+<div class="input-group">
+            <input type="text"
+                   name="username"
+                   placeholder="User Name"
+                   required>
+        </div>
+        <div class="input-group">
+            <input type="password"
+                   name="password"
+                   placeholder="🔒 Password"
+                   required>
+        </div>
+
+        <div class="input-group">
+            <input type="password"
+                   name="confirmPassword"
+                   placeholder="🔐 Confirm Password"
+                   required>
+        </div>
+
+        <button type="submit" class="btn">
+            Register
+        </button>
+
+    </form>
+
+    <div class="footer">
+        Already have an account?
+        <a href="login.html">Login</a>
+    </div>
+
+</div>
+
+</body>
+</html>
